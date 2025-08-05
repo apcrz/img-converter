@@ -1,0 +1,32 @@
+{
+  "name": "convert-img",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "tsx src/index.ts",
+    "build": "tsup src/index.ts --format esm,cjs --dts --out-dir dist --clean",
+    "convert_img": "node dist/index.js",
+    "test": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "bin": {
+    "convert_img": "dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "packageManager": "pnpm@10.13.1",
+  "dependencies": {
+    "@types/node": "^24.2.0",
+    "sharp": "^0.34.3"
+  },
+  "devDependencies": {
+    "@types/fs-extra": "^11.0.4",
+    "@vitest/coverage-v8": "^3.2.4",
+    "tsup": "^8.5.0",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2",
+    "vitest": "^3.2.4"
+  }
+}
